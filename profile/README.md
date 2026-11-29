@@ -14,10 +14,11 @@ The [Lidarr plugins page](https://wiki.servarr.com/en/lidarr/plugins) on the Ser
 
 ## Installed before the move?
 
-These repositories moved here from a personal GitHub account in November 2026. Lidarr keeps each plugin in a folder named after the repository owner, so an update from the new location can leave a second copy behind.
+These repositories moved here from a personal GitHub account in November 2026. Lidarr keeps each plugin in a folder named after the repository owner, so the first update from the new location lands in a new folder next to the old one. Existing installs keep working, and Lidarr still finds updates because GitHub redirects the old addresses.
 
-- **Deezer** removes the old copy on its own. Restart Lidarr once after the update.
-- **Unique Singles** and **Match Threshold**: uninstall the plugin in **System > Plugins**, install it again from the URL above, and restart Lidarr. Lidarr keeps your settings.
+Each plugin removes its old copy on the first start after the update and logs a warning asking you to restart Lidarr. Restart once and a single copy loads, with your settings intact.
+
+If **System > Plugins** still lists a plugin twice after the restart, uninstall both copies, install it again from the URL above, and restart Lidarr.
 
 ## Reporting problems
 
