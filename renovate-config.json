@@ -1,0 +1,16 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "description": "Shared Renovate settings for matrix-runout repositories. Extend with local>matrix-runout/.github:renovate-config",
+  "extends": [
+    "config:recommended",
+    "helpers:pinGitHubActionDigests",
+    "group:allNonMajor",
+    "schedule:weekly"
+  ],
+  "minimumReleaseAge": "3 days",
+  "prConcurrentLimit": 5,
+  "vulnerabilityAlerts": {
+    "description": "Dependabot security updates open the fix for a vulnerable dependency, so Renovate does not open a second one",
+    "enabled": false
+  }
+}
