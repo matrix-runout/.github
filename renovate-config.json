@@ -5,12 +5,21 @@
     "config:recommended",
     "helpers:pinGitHubActionDigests",
     "group:allNonMajor",
-    "schedule:weekly"
+    "schedule:daily"
   ],
   "minimumReleaseAge": "3 days",
   "prConcurrentLimit": 5,
+  "packageRules": [
+    {
+      "description": "Non-major updates merge themselves once the repository's checks pass. Major updates wait for a person",
+      "matchUpdateTypes": ["minor", "patch", "pin", "pinDigest", "digest"],
+      "automerge": true
+    }
+  ],
   "vulnerabilityAlerts": {
-    "description": "Dependabot security updates open the fix for a vulnerable dependency, so Renovate does not open a second one",
-    "enabled": false
+    "description": "A fix for a vulnerable dependency skips the schedule and the release-age hold, and merges itself once checks pass",
+    "enabled": true,
+    "minimumReleaseAge": null,
+    "automerge": true
   }
 }
